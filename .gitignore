@@ -8,3 +8,15 @@
 /captures
 .externalNativeBuild
 ktlint
+.gradle/
+.kotlin/
+build/
+.cxx
+local.properties
+.idea/
+*.jks
+*.keystore
+keystore.properties
+secrets.properties
+.env
+.env.*
